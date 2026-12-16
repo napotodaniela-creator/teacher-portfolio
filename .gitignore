@@ -1,0 +1,13 @@
+/work/
+/outputs/
+/node_modules/
+/assets/*
+!/assets/
+!/assets/daniela-profile-5.jpg
+!/assets/electricity-*.jpg
+!/assets/education-environment-cover.jpg
+!/assets/research-journal-cover.png
+!/assets/educational-theories-cover.svg
+!/assets/bloom-taxonomy-cover.svg
+Thumbs.db
+.DS_Store
