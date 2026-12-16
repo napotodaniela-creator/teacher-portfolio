@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrative cover: Educational theories and learning activities</title>
+  <desc id="desc">An ivory academic cover with a sage classroom illustration and five labeled ideas: behaviorism, constructivism, cognitivism, humanism, and social learning.</desc>
+  <rect width="1600" height="900" fill="#f5f1e8"/>
+  <rect x="0" y="0" width="25" height="900" fill="#748675"/>
+  <circle cx="1280" cy="440" r="270" fill="#e3e8dc"/>
+  <text x="105" y="135" fill="#8b765f" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="5">EDUC 5 · LEARNING IN THEORY AND PRACTICE</text>
+  <text x="105" y="245" fill="#344b40" font-family="Georgia,serif" font-size="68">Educational Theories</text>
+  <text x="105" y="325" fill="#526b59" font-family="Georgia,serif" font-size="48">and Learning Activities</text>
+  <text x="105" y="385" fill="#778278" font-family="Arial,sans-serif" font-size="24">ILLUSTRATIVE COVER · SUPPLEMENTARY VISUAL</text>
+  <rect x="102" y="438" width="760" height="2" fill="#c9b69e"/>
+  <g font-family="Arial,sans-serif" font-size="23" fill="#405448">
+    <rect x="105" y="480" width="326" height="70" rx="10" fill="#e6eadf"/><circle cx="142" cy="515" r="12" fill="#8a9c87"/><text x="172" y="523">Behaviorism</text>
+    <rect x="455" y="480" width="370" height="70" rx="10" fill="#eee3d4"/><circle cx="492" cy="515" r="12" fill="#b99773"/><text x="522" y="523">Constructivism</text>
+    <rect x="105" y="570" width="326" height="70" rx="10" fill="#e8ece6"/><circle cx="142" cy="605" r="12" fill="#718b7e"/><text x="172" y="613">Cognitivism</text>
+    <rect x="455" y="570" width="370" height="70" rx="10" fill="#f0e8dc"/><circle cx="492" cy="605" r="12" fill="#c3a582"/><text x="522" y="613">Humanism</text>
+    <rect x="105" y="660" width="720" height="70" rx="10" fill="#e2e8df"/><circle cx="142" cy="695" r="12" fill="#6d8371"/><text x="172" y="703">Social Learning Theory</text>
+  </g>
+  <g transform="translate(960 245)">
+    <rect x="30" y="65" width="480" height="315" rx="18" fill="#fffefa" stroke="#cbd3c8" stroke-width="5"/>
+    <path d="M80 120h380M80 160h240" stroke="#d7ded4" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="145" cy="250" r="45" fill="#d9b996"/><path d="M83 355c8-58 36-82 62-82s55 24 63 82" fill="#7b907c"/>
+    <circle cx="310" cy="250" r="45" fill="#c6d0bd"/><path d="M247 355c8-58 37-82 63-82s55 24 63 82" fill="#a98564"/>
+    <circle cx="402" cy="112" r="46" fill="#e8d4b9"/><path d="M380 112h44m-22-22v44" stroke="#778b78" stroke-width="8" stroke-linecap="round"/>
+    <path d="M72 405h400" stroke="#a98e70" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <text x="105" y="820" fill="#8b948b" font-family="Arial,sans-serif" font-size="19" letter-spacing="2">CONCEPTUAL VISUAL · NOT AN ORIGINAL COURSE SUBMISSION</text>
+</svg>

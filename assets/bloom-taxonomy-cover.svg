@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrative cover: Assessment Using Bloom’s Taxonomy</title>
+  <desc id="desc">A six-step sage and beige learning pathway in order: Remember, Understand, Apply, Analyze, Evaluate, Create.</desc>
+  <rect width="1600" height="900" fill="#f5f1e8"/>
+  <rect x="0" y="0" width="25" height="900" fill="#748675"/>
+  <text x="105" y="135" fill="#8b765f" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="5">EDUC 5 · LEARNING AND ASSESSMENT</text>
+  <text x="105" y="245" fill="#344b40" font-family="Georgia,serif" font-size="68">Assessment Using</text>
+  <text x="105" y="325" fill="#526b59" font-family="Georgia,serif" font-size="54">Bloom’s Taxonomy</text>
+  <text x="105" y="385" fill="#778278" font-family="Arial,sans-serif" font-size="24">ILLUSTRATIVE COVER · SUPPLEMENTARY VISUAL</text>
+  <text x="105" y="455" fill="#8b765f" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="3">SIX COGNITIVE LEVELS · FOUNDATIONAL TO COMPLEX</text>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <path d="M225 600H1375" stroke="#c9b69e" stroke-width="8" stroke-linecap="round"/>
+    <g><circle cx="225" cy="600" r="58" fill="#dfe7dc" stroke="#788e7b" stroke-width="4"/><text x="225" y="608" fill="#405448" font-size="21" font-weight="700">01</text><text x="225" y="715" fill="#344b40" font-size="22" font-weight="700">Remember</text><text x="225" y="750" fill="#8b948b" font-size="16">RECALL</text></g>
+    <g><circle cx="455" cy="600" r="58" fill="#e9e4d8" stroke="#aa9578" stroke-width="4"/><text x="455" y="608" fill="#405448" font-size="21" font-weight="700">02</text><text x="455" y="715" fill="#344b40" font-size="22" font-weight="700">Understand</text><text x="455" y="750" fill="#8b948b" font-size="16">EXPLAIN</text></g>
+    <g><circle cx="685" cy="600" r="58" fill="#e2e9e2" stroke="#718b7e" stroke-width="4"/><text x="685" y="608" fill="#405448" font-size="21" font-weight="700">03</text><text x="685" y="715" fill="#344b40" font-size="22" font-weight="700">Apply</text><text x="685" y="750" fill="#8b948b" font-size="16">USE</text></g>
+    <g><circle cx="915" cy="600" r="58" fill="#eee5d8" stroke="#b99773" stroke-width="4"/><text x="915" y="608" fill="#405448" font-size="21" font-weight="700">04</text><text x="915" y="715" fill="#344b40" font-size="22" font-weight="700">Analyze</text><text x="915" y="750" fill="#8b948b" font-size="16">EXAMINE</text></g>
+    <g><circle cx="1145" cy="600" r="58" fill="#dfe7dc" stroke="#788e7b" stroke-width="4"/><text x="1145" y="608" fill="#405448" font-size="21" font-weight="700">05</text><text x="1145" y="715" fill="#344b40" font-size="22" font-weight="700">Evaluate</text><text x="1145" y="750" fill="#8b948b" font-size="16">JUDGE</text></g>
+    <g><circle cx="1375" cy="600" r="58" fill="#e9e4d8" stroke="#aa9578" stroke-width="4"/><text x="1375" y="608" fill="#405448" font-size="21" font-weight="700">06</text><text x="1375" y="715" fill="#344b40" font-size="22" font-weight="700">Create</text><text x="1375" y="750" fill="#8b948b" font-size="16">DESIGN</text></g>
+  </g>
+  <text x="105" y="830" fill="#8b948b" font-family="Arial,sans-serif" font-size="19" letter-spacing="2">CONCEPTUAL VISUAL · NOT AN ORIGINAL ASSESSMENT OUTPUT</text>
+</svg>
